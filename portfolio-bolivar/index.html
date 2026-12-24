@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Portfólio pessoal de Bolívar Escobar — Product Design, UI/UX, pesquisa em Design e ensino/escrita.">
+  <title>Bolívar Escobar — Design, pesquisa e outras coisas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main class="home" data-node-id="3311:3">
+    <section class="portrait" aria-label="Retrato de Bolívar Escobar">
+      <div class="portrait__placeholder" aria-hidden="true"></div>
+      <img class="portrait__image" src="./assets/portrait.jpg" alt="Bolívar Escobar em uma paisagem montanhosa" onerror="this.hidden=true">
+    </section>
+
+    <section class="intro" aria-label="Apresentação">
+      <header class="navbar">
+        <div class="navbar__actions">
+          <button class="language-button" type="button" aria-label="Idioma: português brasileiro" title="Português brasileiro">
+            <svg viewBox="0 0 21 15" role="img" aria-hidden="true">
+              <rect width="21" height="15" rx="2" fill="#168A45"/>
+              <path d="M10.5 2.1 18.4 7.5l-7.9 5.4L2.6 7.5z" fill="#F8D447"/>
+              <circle cx="10.5" cy="7.5" r="3.15" fill="#2866A8"/>
+              <path d="M7.8 6.65c1.8-.65 3.85-.35 5.35.55" fill="none" stroke="#fff" stroke-width=".55"/>
+            </svg>
+          </button>
+          <button class="menu-toggle" type="button" aria-label="Fechar menu" aria-expanded="true" aria-controls="site-menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </header>
+
+      <nav class="menu" id="site-menu" aria-label="Menu principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#portfolio">Portfólio/Cases</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#projetos">Projetos e coisas</a>
+      </nav>
+
+      <div class="intro__content" id="sobre">
+        <div class="hero">
+          <div class="hero__mark" aria-hidden="true">
+            <img src="./assets/dodecaedro.gif" alt="" onerror="this.hidden=true">
+            <svg class="hero__mark-fallback" viewBox="0 0 58 58" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round">
+                <path d="m28 3 19 8 7 20-13 21-22-4L4 31 9 11z"/>
+                <path d="m28 3-8 17 14 8 13-17M20 20 4 31m16-11 1 28m13-20 7 25m-7-25 20 3M21 48l20 4M9 11l19-8m-8 17 6 17 15-6 6-17"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="hero__text">
+            <h1>Bolívar Escobar</h1>
+            <p class="intro-copy">E aí, tudo bem? Sou um <strong>designer</strong> que mora em <strong>Curitiba</strong><br class="desktop-break"> e gosta de ajudar as pessoas a fazer <strong>perguntas</strong>.</p>
+          </div>
+
+          <div class="tags" aria-label="Áreas de atuação">
+            <span>Product Design</span>
+            <span>UI/UX</span>
+            <span>Pesquisa em Design</span>
+            <span>Ensino/Escrita</span>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="social" aria-label="Redes sociais"></div>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
