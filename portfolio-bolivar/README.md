@@ -1,26 +1,26 @@
 # Portfólio pessoal — Bolívar Escobar
 
-Primeira implementação da homepage em HTML, CSS e JavaScript vanilla, baseada no frame `Homepage - Desktop` do Figma (node `3311:3`).
+Implementação inicial da homepage e da página Sobre em HTML, CSS e JavaScript vanilla, baseada no arquivo Figma **Site Pessoal — team library**.
 
-## Estrutura
+## Páginas
 
-- `index.html` — estrutura semântica da página.
-- `styles.css` — layout responsivo, tokens de cor e espaçamento.
+- `index.html` — homepage.
+- `sobre/index.html` — página Sobre (estrutura inicial e navegação superior).
+- `styles.css` — layout responsivo, tokens de cor, espaçamento e estilos compartilhados.
 - `script.js` — interação do menu.
-- `assets/` — imagens da interface (ainda pendentes).
 
 ## Executar localmente
 
 Abra `index.html` no navegador. Não há dependências nem etapa de build.
 
-## Imagens pendentes
+## Assets necessários
 
-Adicionar os arquivos:
-- `assets/portrait.jpg` — fotografia do painel esquerdo.
-- `assets/dodecaedro.gif` — GIF do dodecaedro.
+Adicionar à pasta `assets/`:
+- `portrait.webp` — fotografia da homepage.
+- `dodecaedro.gif` — animação do dodecaedro usada na homepage e como ícone de retorno à página inicial na página Sobre.
 
-A página possui fallbacks visuais enquanto esses arquivos não forem adicionados.
+Os caminhos já estão preparados no HTML. Enquanto os arquivos não estiverem no repositório, a homepage e o ícone da navegação exibem fallbacks vetoriais.
 
 ## Referência
 
-Figma: Site Pessoal — team library, frame `3311:3`.
+Figma: Site Pessoal — team library. Homepage: `3311:3`; Sobre: `3384:18`.
