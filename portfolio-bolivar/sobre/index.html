@@ -17,7 +17,13 @@
     <header class="about-navbar">
       <nav class="about-nav" aria-label="Navegação principal">
         <a class="home-mark" href="../" aria-label="Página inicial de Bolívar Escobar">
-          <img src="../assets/dodecaedro.gif" alt="">
+          <img src="../assets/dodecaedro.gif" alt="" onerror="this.hidden=true">
+          <svg class="home-mark__fallback" viewBox="0 0 58 58" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+              <path d="m28 3 19 8 7 20-13 21-22-4L4 31 9 11z"/>
+              <path d="m28 3-8 17 14 8 13-17M20 20 4 31m16-11 1 28m13-20 7 25m-7-25 20 3M21 48l20 4M9 11l19-8m-8 17 6 17 15-6 6-17"/>
+            </g>
+          </svg>
         </a>
         <a class="current-page" href="./" aria-current="page">Sobre</a>
       </nav>
