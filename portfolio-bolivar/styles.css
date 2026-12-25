@@ -180,3 +180,8 @@ h1 { margin: 0; font-family: "Instrument Serif", Georgia, serif; font-size: 64px
   .about-nav { gap: 12px; padding: 8px; }
   .about-content { padding: 0 16px; }
 }
+
+.home-mark { position: relative; color: #9da1a8; }
+.home-mark img, .home-mark__fallback { position: absolute; width: 32px; height: 32px; inset: 0; object-fit: contain; }
+.home-mark__fallback { display: none; }
+.home-mark img[hidden] + .home-mark__fallback { display: block; }
